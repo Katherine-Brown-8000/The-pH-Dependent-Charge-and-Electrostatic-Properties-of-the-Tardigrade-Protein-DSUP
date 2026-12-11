@@ -46,6 +46,8 @@ Code used to create graphs:
  - Low (70 > pIDDT > 50) colored in yellow
  - Very low (pIDDT < 50) Colored in orenge
 
+### The Files for the DSUP structured predicted by AlphaFold3 can be found here:
+
 ## AlphaFold3 data on DSUP
 ![ALT](https://github.com/Katherine-Brown-8000/The-pH-Dependent-Charge-and-Electrostatic-Properties-of-the-Tardigrade-Protein-DSUP/blob/main/AlphaFold3%20Info%20on%20DSUP%20screenshot.png)
 
