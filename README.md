@@ -51,6 +51,10 @@ Code used to create graphs:
 
 ![ALT](https://github.com/Katherine-Brown-8000/The-pH-Dependent-Charge-and-Electrostatic-Properties-of-the-Tardigrade-Protein-DSUP/blob/main/Whole%20Confidence.jpg)
 
+![ALT](https://github.com/Katherine-Brown-8000/The-pH-Dependent-Charge-and-Electrostatic-Properties-of-the-Tardigrade-Protein-DSUP/blob/main/Whole%20Confidence%20pointing%20to%20N-Terminus%20Region.jpg)
+
+The N-Terminus is the start of a protein, and that region has been highlighted for viewing.
+
 
 ## Programs and websites used were:
  - [AlphaFold3](https://alphafoldserver.com/welcome)
